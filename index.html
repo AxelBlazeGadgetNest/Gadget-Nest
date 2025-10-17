@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GadgetNest - Mobile Tech & Accessories</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: #0d0d0d;
+      color: #f0f0f0;
+    }
+    a { color: #1e90ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header {
+      background-color: #111;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #1e90ff;
+    }
+    nav a {
+      margin: 0 15px;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #1e1e1e, #111);
+    }
+    .hero h2 { font-size: 2rem; margin-bottom: 20px; }
+    .hero p { font-size: 1.2rem; max-width: 600px; margin: 0 auto; line-height: 1.5; }
+    .top-picks {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 50px 20px;
+      gap: 20px;
+    }
+    .product-card {
+      background-color: #1a1a1a;
+      border-radius: 10px;
+      width: 250px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.2s;
+    }
+    .product-card:hover { transform: scale(1.05); }
+    .product-card img { max-width: 100%; border-radius: 8px; margin-bottom: 15px; }
+    .product-card h3 { font-size: 1.2rem; margin-bottom: 10px; }
+    .product-card p { font-size: 0.95rem; margin-bottom: 15px; }
+    .product-card a.button {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #1e90ff;
+      color: #fff;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    .blog-section { padding: 50px 20px; max-width: 1200px; margin: 0 auto; }
+    .blog-section h2 { text-align: center; margin-bottom: 40px; font-size: 2rem; color: #1e90ff; }
+    .blog-post { background-color: #1a1a1a; padding: 20px; border-radius: 10px; margin-bottom: 20px; }
+    .blog-post h3 { margin-top: 0; }
+    footer {
+      background-color: #111;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>GadgetNest</h1>
+  <nav>
+    <a href="#top-picks">Top Picks</a>
+    <a href="#blog">Blog</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Welcome to GadgetNest</h2>
+  <p>Your trusted source for the latest mobile tech and accessories. GadgetNest Team brings you expert reviews, top picks, and guides to make your gadgets work for you.</p>
+</section>
+
+<section id="top-picks" class="top-picks">
+  <div class="product-card">
+    <img src="IMAGE_URL_1" alt="MagSafe Charger">
+    <h3>MagSafe Charger</h3>
+    <p>Fast, reliable, and compatible with iPhone 12+ devices.</p>
+    <a href="AFFILIATE_LINK_1" class="button">Buy Now</a>
+  </div>
+  <div class="product-card">
+    <img src="IMAGE_URL_2" alt="Apple AirPods Pro">
+    <h3>Apple AirPods Pro</h3>
+    <p>Noise-cancelling earbuds with long battery life and crisp sound.</p>
+    <a href="AFFILIATE_LINK_2" class="button">Buy Now</a>
+  </div>
+  <div class="product-card">
+    <img src="IMAGE_URL_3" alt="Smart Watch">
+    <h3>Smart Watch</h3>
+    <p>Track your fitness and notifications in style.</p>
+    <a href="AFFILIATE_LINK_3" class="button">Buy Now</a>
+  </div>
+  <div class="product-card">
+    <img src="IMAGE_URL_4" alt="Wireless Charger">
+    <h3>Wireless Charger</h3>
+    <p>Charge your devices quickly without cables.</p>
+    <a href="AFFILIATE_LINK_4" class="button">Buy Now</a>
+  </div>
+  <div class="product-card">
+    <img src="IMAGE_URL_5" alt="Bluetooth Speaker">
+    <h3>Bluetooth Speaker</h3>
+    <p>Portable, loud, and clear sound for every occasion.</p>
+    <a href="AFFILIATE_LINK_5" class="button">Buy Now</a>
+  </div>
+  <div class="product-card">
+    <img src="IMAGE_URL_6" alt="Phone Stand">
+    <h3>Adjustable Phone Stand</h3>
+    <p>Perfect for gaming, video calls, or watching movies hands-free.</p>
+    <a href="AFFILIATE_LINK_6" class="button">Buy Now</a>
+  </div>
+</section>
+
+<section id="blog" class="blog-section">
+  <h2>Latest Reviews</h2>
+  <div class="blog-post">
+    <h3>Top 5 iPhone Accessories You Need</h3>
+    <p>Discover the essential accessories that will make your iPhone experience even better...</p>
+    <a href="#" class="button">Read More</a>
+  </div>
+  <div class="blog-post">
+    <h3>Best Wireless Earbuds in 2025</h3>
+    <p>We tested the latest earbuds for sound quality, battery life, and comfort. Here are our top picks...</p>
+    <a href="#" class="button">Read More</a>
+  </div>
+</section>
+
+<section id="about" class="blog-section">
+  <h2>About GadgetNest</h2>
+  <p>GadgetNest Team is passionate about tech and gadgets. We bring honest, professional reviews and top product picks to help you get the most out of your mobile devices.</p>
+</section>
+
+<section id="contact" class="blog-section">
+  <h2>Contact Us</h2>
+  <p>Have questions or suggestions? Reach out to GadgetNest Team at <a href="mailto:contact@gadgetnest.com">contact@gadgetnest.com</a>.</p>
+</section>
+
+<footer>
+  &copy; 2025 GadgetNest Team. All rights reserved.
+</footer>
+
+</body>
+</html>
